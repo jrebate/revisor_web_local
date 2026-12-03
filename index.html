@@ -206,7 +206,7 @@ details.key ol { margin: 0; padding-left: 1.2em; display: grid; gap: 4px; }
       <div style="display:grid;gap:10px">
         <label class="lbl" for="url">Dirección de la web</label>
         <div class="url-row">
-          <input type="url" id="url" name="url" inputmode="url" autocomplete="url" placeholder="https://www.ejemplo.es" aria-describedby="urlHint" required>
+          <input type="url" id="url" name="url" inputmode="url" autocomplete="url" placeholder="https://centaurux.es" aria-describedby="urlHint" required>
           <button type="submit" class="cz-btn" id="go">Revisar web <span class="cz-arrow" aria-hidden="true">→</span></button>
         </div>
         <p class="hint" id="urlHint">Solo webs públicas. Google abre la página en un móvil simulado con conexión lenta, así que tarda entre 20 y 60 segundos.</p>
@@ -650,7 +650,7 @@ details.key ol { margin: 0; padding-left: 1.2em; display: grid; gap: 4px; }
   $("form").addEventListener("submit", function (e) {
     e.preventDefault();
     var u = normalize($("url").value);
-    if (!u) { $("err").hidden = true; showError("<p>Escribe una dirección web pública, por ejemplo <code>https://www.ejemplo.es</code>.</p>"); $("url").focus(); return; }
+    if (!u) { $("err").hidden = true; showError("<p>Escribe una dirección web pública, por ejemplo <code>https://centaurux.es</code>.</p>"); $("url").focus(); return; }
     $("url").value = u; analyze(u);
   });
   document.querySelectorAll("[data-ex]").forEach(function (b) {
